@@ -8,6 +8,7 @@ numpy = "*"
 isort = "*"
 black = "*"
 pulp = "*"
+networkx = {extras = ["default"], version = "*"}
 
 [dev-packages]
 
