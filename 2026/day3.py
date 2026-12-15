@@ -42,11 +42,11 @@ if __name__ == "__main__":
                                 or x2 < 0
                                 or x2 >= n
                                 or y2 < 0
-                                or y2 >= n
+                                or y2 >= m
                                 or x3 < 0
                                 or x3 >= n
                                 or y3 < 0
-                                or y3 >= n
+                                or y3 >= m
                             ):
                                 continue
                             elif tree_map[x1][y1] == "#" and tree_map[x2][y2] == "#" and tree_map[x3][y3] == "#":
